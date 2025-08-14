@@ -16,7 +16,7 @@
 2.  **登录 Cloudflare 控制台：** [https://dash.cloudflare.com/](https://dash.cloudflare.com/)
 3.  **创建 Pages 项目：** 在您的 Cloudflare 账户中，选择 `Pages` > `创建项目` > `连接到 Git`。
 4.  **选择仓库并部署：** 选择您 Fork 的项目仓库，在 `设置构建和部署` 部分保持默认设置，然后点击 `保存并部署`。
-5.  **创建 D1 数据库：** 参考 [https://github.com/x-dr/telegraph-Image/blob/main/docs/manage.md](https://github.com/x-dr/telegraph-Image/blob/main/docs/manage.md) 创建一个 D1 数据库。
+5.  **创建 D1 数据库：** 参考 [这里](https://github.com/x-dr/telegraph-Image/blob/main/docs/manage.md)。
 6.  **创建数据库表：** 在 D1 数据库控制台中执行以下 SQL 命令创建表：
 ```sql
 DROP TABLE IF EXISTS links;
@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS links (
   `ip` text,
   `status` int,
   `create_time` DATE,
-  `expires_at` timestamp  -- 添加过期时间字段
+  `expires_at` timestamp  
 );
 DROP TABLE IF EXISTS logs;
 CREATE TABLE IF NOT EXISTS logs (
@@ -41,6 +41,10 @@ CREATE TABLE IF NOT EXISTS logs (
   `create_time` DATE
 );
 ```
+8. 选择部署完成short项目，前往后台依次点击`设置`->`函数`->`D1 数据库绑定`->`编辑绑定`->变量名称填写：`DB` 命名空间 `选择你提前创建好的D1` 数据库绑定
+
+9. 重新部署项目，完成。
+
 
 ## API
 短链接生成
@@ -60,3 +64,5 @@ curl -X POST -H "Content-Type: application/json" -d '{"url":"https://url.wangwan
   "link": "http://d.131213.xyz/<slug>"
 }
 ```
+
+原作者仓库https://github.com/wangwangit/short
