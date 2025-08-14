@@ -7,6 +7,8 @@
 *   **UI 大改造：** 重新设计了用户界面，使其更加美观、现代化，并增强了用户体验。
 *   **过期时间选项：** 增加了短链接过期时间选项，更加灵活。
 
+美化版项目链接：https://github.com/wangwangit/short
+
 ## 演示
 [https://url.wangwangit.com/](https://url.wangwangit.com/)
 
@@ -64,5 +66,3 @@ curl -X POST -H "Content-Type: application/json" -d '{"url":"https://url.wangwan
   "link": "http://d.131213.xyz/<slug>"
 }
 ```
-
-原作者仓库https://github.com/wangwangit/short
