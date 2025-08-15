@@ -10,7 +10,7 @@
 美化版项目链接：https://github.com/wangwangit/short
 
 ## 演示
-[https://url.wangwangit.com/](https://url.wangwangit.com/)
+https://s.lethne.com/
 
 ## 使用 Cloudflare Pages 部署
 
